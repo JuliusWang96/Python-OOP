@@ -11,4 +11,4 @@ class Rectangle:
         print("Area of rectangle: {self.base * self.height} square units.")
 
 new_rectangle= Rectangle(10, 5)
-print(new_rectangle.base)
+new_rectangle.display_area()

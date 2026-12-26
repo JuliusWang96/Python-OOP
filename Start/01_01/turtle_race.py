@@ -24,5 +24,30 @@ for i in range(20):
 
     else:
         pen.color("black")
-        
+
+# First contestant
+james = turtle.Turtle()
+james.shape("turtle")
+james.color("red")
+james.penup()
+james.goto(-200, -100)
+
+for i in range(10):
+    james.right(36)
+
+# Second contestant
+julius = turtle.Turtle()
+julius.shape("turtle")
+julius.color("green")
+julius.penup()
+julius.goto(-200, 100)
+
+for i in range(10):
+    julius.right(36)
+
+# The race!
+while james.xcor() < 200 and julius.xcor() < 200:
+    james.forward(random.randint(1,10))
+    julius.forward(random.randint(1,10))
+
 turtle.done()
